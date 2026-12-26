@@ -7,7 +7,7 @@
 ![QGIS](https://img.shields.io/badge/QGIS-cross--checked-589632?logo=qgis&logoColor=white)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aryan0416/terrain-trafficability/blob/main/Terrain_Trafficability_Prototype.ipynb)
 
-![Trafficability classes over hillshade](images/hillshade_overlay.png)
+![Trafficability classes over hillshade](Images/hillshade_overlay.png)
 
 *Green = GO, yellow = SLOW-GO, red = NO-GO (heavy-truck thresholds).*
 
@@ -46,7 +46,7 @@ flowchart LR
 4. **Classify** every pixel as GO, SLOW-GO or NO-GO.
 5. **Export** a hillshade overlay and a georeferenced GeoTIFF that opens in QGIS.
 
-![Slope map and trafficability classes](images/slope_and_classes.png)
+![Slope map and trafficability classes](Images/slope_and_classes.png)
 
 ## Cross-check in QGIS
 
